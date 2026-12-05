@@ -1,0 +1,10 @@
+MA NGUON GEOGEBRA - BAN PHANG (khong co thu muc con)
+Nguon: github.com/geogebra/geogebra, nhanh main (EUPL v1.2).
+
+Tat ca file nam chung mot cho. Duong dan goc duoc ghi trong ten file,
+dau '/' duoc doi thanh '__'.
+Vi du: source__shared__common__src__main__java__org__geogebra__common__kernel__Kernel.java
+tuong ung: source/shared/common/src/main/java/org/geogebra/common/kernel/Kernel.java
+
+Muon khoi phuc lai cay thu muc tren may tinh: chay  python3 khoi-phuc-thu-muc.py
+(dat file nay cung thu muc voi cac file da giai nen cua CA HAI phan).
